@@ -4,6 +4,7 @@
   "private": true,
   "scripts": {
     "preview": "node preview/server.mjs",
-    "verify": "node scripts/verify.mjs"
+    "verify": "node scripts/verify.mjs",
+    "build": "node scripts/build.mjs"
   }
 }
