@@ -1,1 +1,14 @@
-import {readFile} from "node:fs/promises";import {existsSync} from "node:fs";for(const f of ["public/index.html","public/styles.css","preview/server.mjs","data/products.json"])if(!existsSync(f))throw Error("Missing "+f);const h=await readFile("public/index.html","utf8");for(const x of ["Our mission","Our vision","What we focus on","Built by ALLMORROW"])if(!h.includes(x))throw Error("Missing "+x);const v=JSON.parse(await readFile("data/products.json","utf8"));console.log(`ALLMORROW brand verification PASS — ${v.length} products listed.`);
+import { access, readFile } from "node:fs/promises";
+
+const html = await readFile("public/index.html", "utf8");
+const products = JSON.parse(await readFile("data/products.json", "utf8"));
+for (const file of ["public/styles.css", "public/morrow-sculpture.jpg", "preview/server.mjs"]) {
+  await access(file);
+}
+for (const product of products) {
+  if (!html.includes("<h3>" + product.name + "</h3>")) throw new Error("Missing product: " + product.name);
+}
+for (const [, target] of html.matchAll(/href="#([^"]+)"/g)) {
+  if (!html.includes('id="' + target + '"')) throw new Error("Missing anchor: " + target);
+}
+console.log("ALLMORROW verification passed for " + products.length + " products.");

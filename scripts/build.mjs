@@ -20,8 +20,8 @@ const preview = process.env.VERCEL_ENV && process.env.VERCEL_ENV !== "production
 const metadata = [
   '<link rel="canonical" href="' + url.href + '">',
   '<meta property="og:url" content="' + url.href + '">',
-  '<meta property="og:image" content="' + origin + '/morrow-sculpture.jpg">',
-  '<meta property="og:image:alt" content="A sculptural ribbon of champagne metal on a dark background">',
+  '<meta property="og:image" content="' + origin + '/allmorrow-social.jpg">',
+  '<meta property="og:image:alt" content="ALLMORROW: Everything after today. A silver ribbon sculpture on black.">',
   '<script type="application/ld+json">' + JSON.stringify(organization) + '</script>'
 ];
 if (preview) metadata.push('<meta name="robots" content="noindex">');
