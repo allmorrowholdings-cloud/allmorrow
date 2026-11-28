@@ -1,0 +1,80 @@
+[
+  {
+    "id": "v01",
+    "name": "LORUVI",
+    "domain": "WORK",
+    "thesis": "An ALLMORROW product"
+  },
+  {
+    "id": "v02",
+    "name": "CIRQUVO",
+    "domain": "CREATE",
+    "thesis": "An ALLMORROW product"
+  },
+  {
+    "id": "v03",
+    "name": "FraudBell",
+    "domain": "TRUST",
+    "thesis": "Fraud prevention and trust"
+  },
+  {
+    "id": "v04",
+    "name": "KLYBI",
+    "domain": "PLAY / CREATE",
+    "thesis": "Interactive worlds and fandom"
+  },
+  {
+    "id": "v05",
+    "name": "AHOFE",
+    "domain": "STYLE",
+    "thesis": "An ALLMORROW product"
+  },
+  {
+    "id": "v06",
+    "name": "NYAMOU",
+    "domain": "COMMERCE",
+    "thesis": "An ALLMORROW product"
+  },
+  {
+    "id": "v07",
+    "name": "AHGGY",
+    "domain": "STYLE / CRAFT",
+    "thesis": "Made-to-order atelier platform"
+  },
+  {
+    "id": "v08",
+    "name": "EBAASA",
+    "domain": "LEARN / CAPABILITY",
+    "thesis": "Human capability operating system"
+  },
+  {
+    "id": "v09",
+    "name": "MWAHLI",
+    "domain": "LOVE",
+    "thesis": "Love, memory and meaningful moments"
+  },
+  {
+    "id": "v10",
+    "name": "ONYAM",
+    "domain": "RECOGNITION",
+    "thesis": "The House of Recognition"
+  },
+  {
+    "id": "v11",
+    "name": "EKWANO",
+    "domain": "MOVE",
+    "thesis": "Travel Operating System"
+  },
+  {
+    "id": "v12",
+    "name": "EDWUMAX",
+    "domain": "PRODUCTIVITY",
+    "thesis": "Work intelligence and plugin operating layer"
+  },
+  {
+    "id": "v13",
+    "name": "Grow-Online",
+    "domain": "GROW",
+    "thesis": "One platform for digital growth operations"
+  }
+]

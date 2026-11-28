@@ -1,0 +1,9 @@
+{
+  "name": "allmorrow-parent-brand",
+  "version": "1.1.0",
+  "private": true,
+  "scripts": {
+    "preview": "node preview/server.mjs",
+    "verify": "node scripts/verify.mjs"
+  }
+}
