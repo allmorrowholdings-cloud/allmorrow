@@ -14,6 +14,56 @@
   ],
   "redirects": [
     {
+      "source": "/aBell",
+      "destination": "/aSecure/",
+      "permanent": true
+    },
+    {
+      "source": "/aBell/",
+      "destination": "/aSecure/",
+      "permanent": true
+    },
+    {
+      "source": "/aMove",
+      "destination": "/aTravels/",
+      "permanent": true
+    },
+    {
+      "source": "/aMove/",
+      "destination": "/aTravels/",
+      "permanent": true
+    },
+    {
+      "source": "/EKWANO",
+      "destination": "/aTravels/",
+      "permanent": true
+    },
+    {
+      "source": "/EKWANO/",
+      "destination": "/aTravels/",
+      "permanent": true
+    },
+    {
+      "source": "/aWork/services",
+      "destination": "/aWork#services",
+      "permanent": false
+    },
+    {
+      "source": "/aWork/services/",
+      "destination": "/aWork#services",
+      "permanent": false
+    },
+    {
+      "source": "/aWork/contact",
+      "destination": "/contact/",
+      "permanent": false
+    },
+    {
+      "source": "/aWork/contact/",
+      "destination": "/contact/",
+      "permanent": false
+    },
+    {
       "source": "/aWork/",
       "destination": "/aWork",
       "permanent": true

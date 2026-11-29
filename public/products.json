@@ -1,24 +1,11 @@
 [
   {
-    "id": "v10",
-    "name": "aAwards",
-    "domain": "RECOGNITION",
-    "thesis": "The House of Recognition",
-    "url": "/aAwards/"
-  },
-  {
-    "id": "v05",
-    "name": "aBeauty",
-    "domain": "STYLE",
-    "thesis": "An Allmorrow product",
-    "url": "/aBeauty/"
-  },
-  {
-    "id": "v03",
-    "name": "aSecure",
-    "domain": "TRUST",
-    "thesis": "Fraud prevention and trust",
-    "url": "/aBell/"
+    "id": "v14",
+    "name": "aWork",
+    "domain": "SERVICES",
+    "thesis": "Find skilled artisans in Ghana for repairs, installations and custom work.",
+    "url": "/aWork/",
+    "appUrl": "https://www.allmorrow.com/aWork"
   },
   {
     "id": "v01",
@@ -28,11 +15,18 @@
     "url": "/aBook/"
   },
   {
-    "id": "v06",
-    "name": "aCommerce",
-    "domain": "COMMERCE",
+    "id": "v02",
+    "name": "aGreen",
+    "domain": "CREATE",
     "thesis": "An Allmorrow product",
-    "url": "/aCommerce/"
+    "url": "/aGreen/"
+  },
+  {
+    "id": "v03",
+    "name": "aSecure",
+    "domain": "TRUST",
+    "thesis": "Fraud prevention and trust",
+    "url": "/aSecure/"
   },
   {
     "id": "v04",
@@ -42,11 +36,61 @@
     "url": "/aGames/"
   },
   {
-    "id": "v02",
-    "name": "aGreen",
-    "domain": "CREATE",
+    "id": "v05",
+    "name": "aBeauty",
+    "domain": "STYLE",
     "thesis": "An Allmorrow product",
-    "url": "/aGreen/"
+    "url": "/aBeauty/"
+  },
+  {
+    "id": "v06",
+    "name": "aCommerce",
+    "domain": "COMMERCE",
+    "thesis": "An Allmorrow product",
+    "url": "/aCommerce/"
+  },
+  {
+    "id": "v07",
+    "name": "aStyle",
+    "domain": "STYLE / CRAFT",
+    "thesis": "Made-to-order atelier platform",
+    "url": "/aStyle/"
+  },
+  {
+    "id": "v08",
+    "name": "aLearn",
+    "domain": "LEARN / CAPABILITY",
+    "thesis": "Human capability operating system",
+    "url": "/aLearn/"
+  },
+  {
+    "id": "v09",
+    "name": "aRed",
+    "domain": "LOVE",
+    "thesis": "Love, memory and meaningful moments",
+    "appUrl": "https://mwahli.vercel.app/",
+    "url": "/aRed/"
+  },
+  {
+    "id": "v10",
+    "name": "aAwards",
+    "domain": "RECOGNITION",
+    "thesis": "The House of Recognition",
+    "url": "/aAwards/"
+  },
+  {
+    "id": "v11",
+    "name": "aTravels",
+    "domain": "MOVE",
+    "thesis": "Travel Operating System",
+    "url": "/aTravels/"
+  },
+  {
+    "id": "v12",
+    "name": "aMax",
+    "domain": "PRODUCTIVITY",
+    "thesis": "Work intelligence and plugin operating layer",
+    "url": "/aMax/"
   },
   {
     "id": "v13",
@@ -61,49 +105,5 @@
     "domain": "HEALTH",
     "thesis": "An Allmorrow product",
     "url": "/aHealth/"
-  },
-  {
-    "id": "v08",
-    "name": "aLearn",
-    "domain": "LEARN / CAPABILITY",
-    "thesis": "Human capability operating system",
-    "url": "/aLearn/"
-  },
-  {
-    "id": "v12",
-    "name": "aMax",
-    "domain": "PRODUCTIVITY",
-    "thesis": "Work intelligence and plugin operating layer",
-    "url": "/aMax/"
-  },
-  {
-    "id": "v11",
-    "name": "aMove",
-    "domain": "MOVE",
-    "thesis": "Travel Operating System",
-    "url": "/aMove/"
-  },
-  {
-    "id": "v09",
-    "name": "aRed",
-    "domain": "LOVE",
-    "thesis": "Love, memory and meaningful moments",
-    "appUrl": "https://mwahli.vercel.app/",
-    "url": "/aRed/"
-  },
-  {
-    "id": "v07",
-    "name": "aStyle",
-    "domain": "STYLE / CRAFT",
-    "thesis": "Made-to-order atelier platform",
-    "url": "/aStyle/"
-  },
-  {
-    "id": "v14",
-    "name": "aWork",
-    "domain": "SERVICES",
-    "thesis": "Find skilled artisans in Ghana for repairs, installations and custom work.",
-    "url": "/aWork/",
-    "appUrl": "https://www.allmorrow.com/aWork"
   }
 ]

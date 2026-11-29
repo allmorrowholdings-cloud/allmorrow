@@ -12,30 +12,31 @@
   <meta property="og:description" content="The House of Recognition">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="manifest" href="/manifest.webmanifest">
-  <link rel="icon" type="image/png" href="/favicon-rounded.png">
   <link rel="stylesheet" href="/styles.css">
-  <script defer src="/navigation.js"></script>
+  <script defer src="/allmorrow-navigation.js"></script>
+<link rel="icon" type="image/png" href="/favicon-rounded.png">
 </head>
 <body id="top">
   <a class="skip" href="#main">Skip to content</a>
-  <header class="site-header">
-    <div class="wrap bar">
-      <a class="brand" href="/" aria-label="Allmorrow home"><img class="brand-logo" src="/logo.png" width="40" height="40" alt=""></a>
-      <nav aria-label="Main navigation" class="desktop-links"><a href="/#about">About</a></nav>
-      <div class="tools">
-        <button hidden aria-label="Search products" aria-expanded="false" aria-controls="search-panel" data-panel="search-panel"><i class="glass"></i></button>
-        <button hidden aria-label="Install apps" aria-expanded="false" aria-controls="install-panel" data-panel="install-panel"><i class="download">&#8595;</i></button>
-        <button hidden class="menu-toggle" aria-label="Menu" aria-expanded="false" aria-controls="menu-panel" data-panel="menu-panel"><i class="hamburger"></i></button>
-      </div>
-    </div>
-    <div class="drop" id="search-panel" hidden><div class="wrap"><label for="product-query">Search Allmorrow</label><input type="search" id="product-query" autocomplete="off" placeholder="Search products"><ul class="drop-links" id="results"></ul><p id="empty-results" hidden>No products found.</p></div></div>
-    <div class="drop" id="install-panel" hidden><div class="wrap"><a class="drop-action" href="/apps/">Install available apps</a></div></div>
-    <div class="drop" id="menu-panel" hidden><nav class="wrap" aria-label="Mobile navigation"><a href="/#about">About</a><div class="drop-links" id="mobile-products"></div></nav></div>
-  </header>
+  <allmorrow-navigation><nav aria-label="Allmorrow navigation"><a href="/" aria-label="Allmorrow home"><img src="/logo.png" width="40" height="40" alt="Allmorrow"></a><a href="/products/">Products</a><a href="/about/">About</a></nav></allmorrow-navigation>
   <main id="main" class="wrap subpage">
     <h1>aAwards</h1>
     <p class="sub-lede">The House of Recognition</p>
   </main>
-  <footer><div class="wrap foot"><a href="#top" class="brand" aria-label="Allmorrow home"><img class="brand-logo" src="/logo.png" width="40" height="40" alt="">Allmorrow</a><small>&copy; 2026 Allmorrow Holdings Ltd.</small><a href="#top">Back to top</a></div></footer>
+  <footer class="am-footer"><div class="wrap"><div class="am-footer-grid"><section aria-label="Allmorrow products"><h2>Our products</h2><ul class="am-product-links"><li><a href="/aWork">aWork</a></li>
+<li><a href="/aBook/">aBook</a></li>
+<li><a href="/aGreen/">aGreen</a></li>
+<li><a href="/aSecure/">aSecure</a></li>
+<li><a href="/aGames/">aGames</a></li>
+<li><a href="/aBeauty/">aBeauty</a></li>
+<li><a href="/aCommerce/">aCommerce</a></li>
+<li><a href="/aStyle/">aStyle</a></li>
+<li><a href="/aLearn/">aLearn</a></li>
+<li><a href="/aRed/">aRed</a></li>
+<li><a href="/aAwards/">aAwards</a></li>
+<li><a href="/aTravels/">aTravels</a></li>
+<li><a href="/aMax/">aMax</a></li>
+<li><a href="/aGrow/">aGrow</a></li>
+<li><a href="/aHealth/">aHealth</a></li></ul></section><section><h2>Discover</h2><ul><li><a href="/products/">All products</a></li><li><a href="/about/">About</a></li><li><a href="/apps/">Install apps</a></li><li><a href="/contact/">Contact</a></li></ul></section></div><div class="am-footer-bottom"><a href="/" aria-label="Allmorrow home"><img src="/logo.png" width="40" height="40" alt="Allmorrow"></a><small>&copy; 2026 Allmorrow Holdings Ltd.</small><a href="#top">Back to top</a></div></div></footer>
 </body>
 </html>
