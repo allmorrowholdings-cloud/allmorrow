@@ -1,1 +1,15 @@
-{"name": "ALLMORROW", "short_name": "ALLMORROW", "start_url": "/", "display": "standalone", "background_color": "#070707", "theme_color": "#070707"}
+{
+  "name": "ALLMORROW",
+  "short_name": "ALLMORROW",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#070707",
+  "theme_color": "#070707",
+  "icons": [
+    {
+      "src": "/fav.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
