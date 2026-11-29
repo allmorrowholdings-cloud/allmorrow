@@ -15,7 +15,7 @@
   },
   {
     "id": "v03",
-    "name": "aBell",
+    "name": "aSecure",
     "domain": "TRUST",
     "thesis": "Fraud prevention and trust",
     "url": "/aBell/"
@@ -104,6 +104,6 @@
     "domain": "SERVICES",
     "thesis": "Find skilled artisans in Ghana for repairs, installations and custom work.",
     "url": "/aWork/",
-    "appUrl": "https://www.allmorrow.com/aWork/"
+    "appUrl": "https://www.allmorrow.com/aWork"
   }
 ]

@@ -14,24 +14,11 @@
   <link rel="manifest" href="/manifest.webmanifest">
   <link rel="icon" type="image/png" href="/favicon-rounded.png">
   <link rel="stylesheet" href="/styles.css">
-  <script defer src="/navigation.js"></script>
+  <script defer src="/allmorrow-navigation.js"></script>
 </head>
 <body id="top">
   <a class="skip" href="#main">Skip to content</a>
-  <header class="site-header">
-    <div class="wrap bar">
-      <a class="brand" href="/" aria-label="Allmorrow home"><img class="brand-logo" src="/logo.png" width="40" height="40" alt=""></a>
-      <nav aria-label="Main navigation" class="desktop-links"><a href="/#about">About</a></nav>
-      <div class="tools">
-        <button hidden aria-label="Search products" aria-expanded="false" aria-controls="search-panel" data-panel="search-panel"><i class="glass"></i></button>
-        <button hidden aria-label="Install apps" aria-expanded="false" aria-controls="install-panel" data-panel="install-panel"><i class="download">&#8595;</i></button>
-        <button hidden class="menu-toggle" aria-label="Menu" aria-expanded="false" aria-controls="menu-panel" data-panel="menu-panel"><i class="hamburger"></i></button>
-      </div>
-    </div>
-    <div class="drop" id="search-panel" hidden><div class="wrap"><label for="product-query">Search Allmorrow</label><input type="search" id="product-query" autocomplete="off" placeholder="Search products"><ul class="drop-links" id="results"></ul><p id="empty-results" hidden>No products found.</p></div></div>
-    <div class="drop" id="install-panel" hidden><div class="wrap"><a class="drop-action" href="/apps/">Install available apps</a></div></div>
-    <div class="drop" id="menu-panel" hidden><nav class="wrap" aria-label="Mobile navigation"><a href="/#about">About</a><div class="drop-links" id="mobile-products"></div></nav></div>
-  </header>
+  <allmorrow-navigation><nav aria-label="Allmorrow navigation"><a href="/"><img src="/logo.png" width="40" height="40" alt="Allmorrow"></a><a href="/aWork">aWork</a><a href="/#products">Products</a><a href="/#mission">Approach</a></nav></allmorrow-navigation>
   <main id="main" class="wrap subpage">
     <h1>Install apps</h1><p class="sub-lede">Open an app below to install it on your device.</p>
     <div class="app-list"><article id="aWork"><h2>aWork</h2><p>Find skilled artisans in Ghana for repairs, installations and custom work.</p><a class="button" href="https://www.allmorrow.com/aWork/">Open aWork</a></article><article id="aRed"><h2>aRed</h2><p>Love, memory and meaningful moments</p><a class="button" href="https://mwahli.vercel.app/">Open aRed</a></article></div>
