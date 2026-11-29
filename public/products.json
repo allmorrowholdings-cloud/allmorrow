@@ -1,95 +1,109 @@
 [
   {
-    "id": "v14",
-    "name": "aWork",
-    "domain": "SERVICES",
-    "thesis": "Find skilled artisans in Ghana for repairs, installations and custom work.",
-    "url": "/aWork/",
-    "appUrl": "https://handework.allmorrow.com/"
-  },
-  {
-    "id": "v01",
-    "name": "aBook",
-    "domain": "WORK",
-    "thesis": "An ALLMORROW product"
-  },
-  {
-    "id": "v02",
-    "name": "aGreen",
-    "domain": "CREATE",
-    "thesis": "An ALLMORROW product"
-  },
-  {
-    "id": "v03",
-    "name": "aBell",
-    "domain": "TRUST",
-    "thesis": "Fraud prevention and trust"
-  },
-  {
-    "id": "v04",
-    "name": "aGames",
-    "domain": "PLAY / CREATE",
-    "thesis": "Interactive worlds and fandom"
+    "id": "v10",
+    "name": "aAwards",
+    "domain": "RECOGNITION",
+    "thesis": "The House of Recognition",
+    "url": "/aAwards/"
   },
   {
     "id": "v05",
     "name": "aBeauty",
     "domain": "STYLE",
-    "thesis": "An ALLMORROW product"
+    "thesis": "An ALLMORROW product",
+    "url": "/aBeauty/"
+  },
+  {
+    "id": "v03",
+    "name": "aBell",
+    "domain": "TRUST",
+    "thesis": "Fraud prevention and trust",
+    "url": "/aBell/"
+  },
+  {
+    "id": "v01",
+    "name": "aBook",
+    "domain": "WORK",
+    "thesis": "An ALLMORROW product",
+    "url": "/aBook/"
   },
   {
     "id": "v06",
     "name": "aCommerce",
     "domain": "COMMERCE",
-    "thesis": "An ALLMORROW product"
+    "thesis": "An ALLMORROW product",
+    "url": "/aCommerce/"
   },
   {
-    "id": "v07",
-    "name": "aStyle",
-    "domain": "STYLE / CRAFT",
-    "thesis": "Made-to-order atelier platform"
+    "id": "v04",
+    "name": "aGames",
+    "domain": "PLAY / CREATE",
+    "thesis": "Interactive worlds and fandom",
+    "url": "/aGames/"
+  },
+  {
+    "id": "v02",
+    "name": "aGreen",
+    "domain": "CREATE",
+    "thesis": "An ALLMORROW product",
+    "url": "/aGreen/"
+  },
+  {
+    "id": "v13",
+    "name": "aGrow",
+    "domain": "GROW",
+    "thesis": "One platform for digital growth operations",
+    "url": "/aGrow/"
+  },
+  {
+    "id": "v15",
+    "name": "aHealth",
+    "domain": "HEALTH",
+    "thesis": "An ALLMORROW product",
+    "url": "/aHealth/"
   },
   {
     "id": "v08",
     "name": "aLearn",
     "domain": "LEARN / CAPABILITY",
-    "thesis": "Human capability operating system"
+    "thesis": "Human capability operating system",
+    "url": "/aLearn/"
+  },
+  {
+    "id": "v12",
+    "name": "aMax",
+    "domain": "PRODUCTIVITY",
+    "thesis": "Work intelligence and plugin operating layer",
+    "url": "/aMax/"
+  },
+  {
+    "id": "v11",
+    "name": "aMove",
+    "domain": "MOVE",
+    "thesis": "Travel Operating System",
+    "url": "/aMove/"
   },
   {
     "id": "v09",
     "name": "aRed",
     "domain": "LOVE",
     "thesis": "Love, memory and meaningful moments",
-    "appUrl": "https://mwahli.vercel.app/"
+    "appUrl": "https://mwahli.vercel.app/",
+    "url": "/aRed/"
   },
   {
-    "id": "v10",
-    "name": "aAwards",
-    "domain": "RECOGNITION",
-    "thesis": "The House of Recognition"
+    "id": "v07",
+    "name": "aStyle",
+    "domain": "STYLE / CRAFT",
+    "thesis": "Made-to-order atelier platform",
+    "url": "/aStyle/"
   },
   {
-    "id": "v11",
-    "name": "EKWANO",
-    "domain": "MOVE",
-    "thesis": "Travel Operating System"
-  },
-  {
-    "id": "v12",
-    "name": "aMax",
-    "domain": "PRODUCTIVITY",
-    "thesis": "Work intelligence and plugin operating layer"
-  },
-  {
-    "id": "v13",
-    "name": "aGrow",
-    "domain": "GROW",
-    "thesis": "One platform for digital growth operations"
-  },
-  {
-    "id": "v15",
-    "name": "aHealth",
-    "domain": "HEALTH",
-    "thesis": "An ALLMORROW product"
+    "id": "v14",
+    "name": "aWork",
+    "domain": "SERVICES",
+    "thesis": "Find skilled artisans in Ghana for repairs, installations and custom work.",
+    "url": "/aWork/",
+    "appUrl": "https://handework.allmorrow.com/"
   }
 ]

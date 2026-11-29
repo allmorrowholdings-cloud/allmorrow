@@ -4,6 +4,8 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 const publicRoot = fileURLToPath(new URL("../public/", import.meta.url));
+const catalog = JSON.parse(await readFile(path.join(publicRoot, "products.json"), "utf8"));
+const folders = new Set(["apps", ...catalog.map(product => product.name)]);
 const contentTypes = {
   ".html": "text/html; charset=utf-8",
   ".js": "text/javascript; charset=utf-8",
@@ -19,14 +21,13 @@ const contentTypes = {
 const server = http.createServer(async (request, response) => {
   try {
     const pathname = new URL(request.url, "http://localhost").pathname;
-    const filename = /^\/(aWork|apps)\/?$/.test(pathname)
-      ? pathname.split("/")[1] + "/index.html"
-      : pathname === "/" ? "index.html" : pathname.slice(1);
+    const route = pathname.slice(1).replace(/\/$/, "");
+    const filename = folders.has(route) ? route + "/index.html" : pathname.slice(1) || "index.html";
     let status = 200;
     let body;
     let extension = path.extname(filename);
     try {
-      if (!/^(?:(?:aWork|apps)\/)?[a-zA-Z0-9_-]+\.[a-zA-Z0-9]+$/.test(filename)) {
+      if (!/^(?:[a-zA-Z0-9_-]+\/)?[a-zA-Z0-9_-]+\.[a-zA-Z0-9]+$/.test(filename)) {
         throw Object.assign(new Error("Unknown route"), { code: "ENOENT" });
       }
       body = await readFile(path.join(publicRoot, filename));

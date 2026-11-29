@@ -16,7 +16,7 @@ function closePanel(restoreFocus = false) {
 
 function linkTo(product) {
   const link = document.createElement("a");
-  link.href = product.url || "/#" + product.name;
+  link.href = product.url;
   link.textContent = product.name;
   return link;
 }
@@ -37,14 +37,10 @@ function search() {
 async function initialize() {
   const response = await fetch("/products.json");
   if (!response.ok) return;
-  catalog = await response.json();
+  catalog = (await response.json()).sort((a, b) => a.name.localeCompare(b.name, "en"));
   const mobile = document.getElementById("mobile-products");
   mobile.append(...catalog.map(linkTo));
-  for (const product of catalog.slice(1)) {
-    const link = linkTo(product);
-    link.className = "extra-product";
-    desktop.insertBefore(link, desktop.querySelector('[href="/#products"]'));
-  }
+  desktop.prepend(...catalog.map(linkTo));
   search();
   header.classList.add("interactive");
   for (const control of controls) {
@@ -71,4 +67,4 @@ document.addEventListener("click", event => {
 header.addEventListener("focusout", event => {
   if (event.relatedTarget && !header.contains(event.relatedTarget)) closePanel();
 });
-matchMedia("(max-width: 760px)").addEventListener("change", () => closePanel());
+matchMedia("(max-width: 1249px)").addEventListener("change", () => closePanel());

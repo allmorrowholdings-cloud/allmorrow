@@ -8,7 +8,8 @@ if (url.protocol !== "https:" || url.username || url.password || url.pathname !=
 }
 
 const origin = url.origin;
-const routes = ["", "aWork/", "apps/"];
+const products = JSON.parse(await readFile("public/products.json", "utf8"));
+const routes = ["", "apps/", ...products.map(product => product.url.slice(1))];
 const organization = {
   "@context": "https://schema.org",
   "@type": "Organization",
