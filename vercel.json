@@ -11,5 +11,27 @@
       "source": "/aWork/:path*",
       "destination": "https://handework-alpha.vercel.app/aWork/:path*"
     }
+  ],
+  "redirects": [
+    {
+      "source": "/aWork/",
+      "destination": "/aWork",
+      "permanent": true
+    },
+    {
+      "source": "/awork",
+      "destination": "/aWork",
+      "permanent": true
+    },
+    {
+      "source": "/awork/",
+      "destination": "/aWork",
+      "permanent": true
+    },
+    {
+      "source": "/awork/:path+",
+      "destination": "/aWork/:path+",
+      "permanent": true
+    }
   ]
 }
