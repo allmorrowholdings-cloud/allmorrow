@@ -1,4 +1,4 @@
-import { cp, readFile, writeFile } from "node:fs/promises";
+import { cp, readFile, writeFile, rm } from "node:fs/promises";
 
 const domain = process.env.SITE_URL || process.env.VERCEL_PROJECT_PRODUCTION_URL;
 if (!domain) throw new Error("Set SITE_URL to the public HTTPS origin before building.");
@@ -10,6 +10,7 @@ if (url.protocol !== "https:" || url.username || url.password || url.pathname !=
 const origin = url.origin;
 const products = JSON.parse(await readFile("public/products.json", "utf8"));
 const routes = ["", "apps/", ...products.map(product => product.url.slice(1))];
+const staticRoutes = routes.filter(route => route.replace(/\/$/, "").toLowerCase() !== "awork");
 const organization = {
   "@context": "https://schema.org",
   "@type": "Organization",
@@ -18,8 +19,10 @@ const organization = {
   url: url.href
 };
 const preview = process.env.VERCEL_ENV && process.env.VERCEL_ENV !== "production";
+await rm("dist", { recursive: true, force: true });
 await cp("public", "dist", { recursive: true });
-for (const route of routes) {
+await rm("dist/aWork", { recursive: true, force: true });
+for (const route of staticRoutes) {
   const canonical = new URL(route, url).href;
   const file = "dist/" + route + "index.html";
   const html = await readFile(file, "utf8");

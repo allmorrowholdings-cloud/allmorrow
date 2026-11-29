@@ -1,5 +1,15 @@
 {
   "framework": null,
   "buildCommand": "npm run build",
-  "outputDirectory": "dist"
+  "outputDirectory": "dist",
+  "rewrites": [
+    {
+      "source": "/aWork",
+      "destination": "https://handework-alpha.vercel.app/aWork"
+    },
+    {
+      "source": "/aWork/:path*",
+      "destination": "https://handework-alpha.vercel.app/aWork/:path*"
+    }
+  ]
 }
