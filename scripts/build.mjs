@@ -13,8 +13,8 @@ const routes = ["", "apps/", ...products.map(product => product.url.slice(1))];
 const organization = {
   "@context": "https://schema.org",
   "@type": "Organization",
-  name: "ALLMORROW",
-  legalName: "ALLMORROW Holdings Ltd.",
+  name: "Allmorrow",
+  legalName: "Allmorrow Holdings Ltd.",
   url: url.href
 };
 const preview = process.env.VERCEL_ENV && process.env.VERCEL_ENV !== "production";
