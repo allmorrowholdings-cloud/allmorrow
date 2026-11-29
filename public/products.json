@@ -1,61 +1,70 @@
 [
   {
+    "id": "v14",
+    "name": "aWork",
+    "domain": "SERVICES",
+    "thesis": "Find skilled artisans in Ghana for repairs, installations and custom work.",
+    "url": "/aWork/",
+    "appUrl": "https://handework.allmorrow.com/"
+  },
+  {
     "id": "v01",
-    "name": "LORUVI",
+    "name": "aBook",
     "domain": "WORK",
     "thesis": "An ALLMORROW product"
   },
   {
     "id": "v02",
-    "name": "CIRQUVO",
+    "name": "aGreen",
     "domain": "CREATE",
     "thesis": "An ALLMORROW product"
   },
   {
     "id": "v03",
-    "name": "FraudBell",
+    "name": "aBell",
     "domain": "TRUST",
     "thesis": "Fraud prevention and trust"
   },
   {
     "id": "v04",
-    "name": "KLYBI",
+    "name": "aGames",
     "domain": "PLAY / CREATE",
     "thesis": "Interactive worlds and fandom"
   },
   {
     "id": "v05",
-    "name": "AHOFE",
+    "name": "aBeauty",
     "domain": "STYLE",
     "thesis": "An ALLMORROW product"
   },
   {
     "id": "v06",
-    "name": "NYAMOU",
+    "name": "aCommerce",
     "domain": "COMMERCE",
     "thesis": "An ALLMORROW product"
   },
   {
     "id": "v07",
-    "name": "AHGGY",
+    "name": "aStyle",
     "domain": "STYLE / CRAFT",
     "thesis": "Made-to-order atelier platform"
   },
   {
     "id": "v08",
-    "name": "EBAASA",
+    "name": "aLearn",
     "domain": "LEARN / CAPABILITY",
     "thesis": "Human capability operating system"
   },
   {
     "id": "v09",
-    "name": "MWAHLI",
+    "name": "aRed",
     "domain": "LOVE",
-    "thesis": "Love, memory and meaningful moments"
+    "thesis": "Love, memory and meaningful moments",
+    "appUrl": "https://mwahli.vercel.app/"
   },
   {
     "id": "v10",
-    "name": "ONYAM",
+    "name": "aAwards",
     "domain": "RECOGNITION",
     "thesis": "The House of Recognition"
   },
@@ -67,14 +76,20 @@
   },
   {
     "id": "v12",
-    "name": "EDWUMAX",
+    "name": "aMax",
     "domain": "PRODUCTIVITY",
     "thesis": "Work intelligence and plugin operating layer"
   },
   {
     "id": "v13",
-    "name": "Grow-Online",
+    "name": "aGrow",
     "domain": "GROW",
     "thesis": "One platform for digital growth operations"
+  },
+  {
+    "id": "v15",
+    "name": "aHealth",
+    "domain": "HEALTH",
+    "thesis": "An ALLMORROW product"
   }
 ]

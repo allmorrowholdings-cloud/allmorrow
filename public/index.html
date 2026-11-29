@@ -5,23 +5,32 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#070707">
   <title>ALLMORROW | Products for everyday life</title>
-  <meta name="description" content="Explore 13 ALLMORROW products for everyday life, from FraudBell for fraud prevention to EKWANO for travel and MWAHLI for preserving meaningful moments.">
+  <meta name="description" content="Explore ALLMORROW products for everyday life, from aWork for artisan services to aBell for fraud prevention and aRed for meaningful moments.">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="ALLMORROW">
   <meta property="og:title" content="ALLMORROW | Products for everyday life">
-  <meta property="og:description" content="Explore 13 ALLMORROW products for everyday life, from FraudBell for fraud prevention to EKWANO for travel and MWAHLI for preserving meaningful moments.">
+  <meta property="og:description" content="Explore ALLMORROW products for everyday life, from aWork for artisan services to aBell for fraud prevention and aRed for meaningful moments.">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="manifest" href="/manifest.webmanifest">
-  <link rel="icon" type="image/png" href="/logo-on-lightmood.png">
+  <link rel="icon" type="image/png" href="/favicon-rounded.png">
   <link rel="stylesheet" href="/styles.css">
+  <script defer src="/navigation.js"></script>
 </head>
 <body id="top">
   <a class="skip" href="#main">Skip to content</a>
-  <header>
+  <header class="site-header">
     <div class="wrap bar">
-      <a class="brand" href="#top" aria-label="Allmorrow home"><img class="brand-logo" src="/logo.png" width="40" height="40" alt=""></a>
-      <nav aria-label="Main navigation"><a href="#mission">Approach</a><a href="#products">Products</a></nav>
+      <a class="brand" href="/" aria-label="Allmorrow home"><img class="brand-logo" src="/logo.png" width="40" height="40" alt=""></a>
+      <nav aria-label="Main navigation" class="desktop-links"><a href="/aWork/">aWork</a><a href="/#products">Products</a><a href="/#mission">Approach</a></nav>
+      <div class="tools">
+        <button hidden aria-label="Search products" aria-expanded="false" aria-controls="search-panel" data-panel="search-panel"><i class="glass"></i></button>
+        <button hidden aria-label="Install apps" aria-expanded="false" aria-controls="install-panel" data-panel="install-panel"><i class="download">&#8595;</i></button>
+        <button hidden class="menu-toggle" aria-label="Menu" aria-expanded="false" aria-controls="menu-panel" data-panel="menu-panel"><i class="hamburger"></i></button>
+      </div>
     </div>
+    <div class="drop" id="search-panel" hidden><div class="wrap"><label for="product-query">Search ALLMORROW</label><input type="search" id="product-query" autocomplete="off" placeholder="Search products"><ul class="drop-links" id="results"></ul><p id="empty-results" hidden>No products found.</p></div></div>
+    <div class="drop" id="install-panel" hidden><div class="wrap"><a class="drop-action" href="/apps/">Install available apps</a></div></div>
+    <div class="drop" id="menu-panel" hidden><nav class="wrap" aria-label="Mobile navigation"><a href="/#products">All products</a><a href="/#mission">Our approach</a><div class="drop-links" id="mobile-products"></div></nav></div>
   </header>
   <main id="main">
     <section class="hero" aria-labelledby="hero-title">
@@ -42,21 +51,23 @@
       </div>
     </section>
     <section class="directory" id="products" aria-labelledby="products-title">
-      <div class="wrap"><div class="directory-head"><h2 id="products-title">Our products</h2><span>13 products</span></div>
+      <div class="wrap"><div class="directory-head"><h2 id="products-title">Our products</h2><span>15 products</span></div>
         <div class="portfolio">
-          <article class="product"><h3>LORUVI</h3><small>WORK</small></article>
-          <article class="product"><h3>CIRQUVO</h3><small>CREATE</small></article>
-          <article class="product"><h3>FraudBell</h3><small>TRUST</small><p>Fraud prevention and trust</p></article>
-          <article class="product"><h3>KLYBI</h3><small>PLAY / CREATE</small><p>Interactive worlds and fandom</p></article>
-          <article class="product"><h3>AHOFE</h3><small>STYLE</small></article>
-          <article class="product"><h3>NYAMOU</h3><small>COMMERCE</small></article>
-          <article class="product"><h3>AHGGY</h3><small>STYLE / CRAFT</small><p>Made-to-order atelier platform</p></article>
-          <article class="product"><h3>EBAASA</h3><small>LEARN / CAPABILITY</small><p>Human capability operating system</p></article>
-          <article class="product"><h3>MWAHLI</h3><small>LOVE</small><p>Love, memory and meaningful moments</p></article>
-          <article class="product"><h3>ONYAM</h3><small>RECOGNITION</small><p>The House of Recognition</p></article>
-          <article class="product"><h3>EKWANO</h3><small>MOVE</small><p>Travel Operating System</p></article>
-          <article class="product"><h3>EDWUMAX</h3><small>PRODUCTIVITY</small><p>Work intelligence and plugin operating layer</p></article>
-          <article class="product"><h3>Grow-Online</h3><small>GROW</small><p>One platform for digital growth operations</p></article>
+          <article class="product" id="aWork"><h3><a href="/aWork/">aWork</a></h3><small>SERVICES</small><p>Find skilled artisans in Ghana for repairs, installations and custom work.</p></article>
+          <article class="product" id="aBook"><h3>aBook</h3><small>WORK</small></article>
+          <article class="product" id="aGreen"><h3>aGreen</h3><small>CREATE</small></article>
+          <article class="product" id="aBell"><h3>aBell</h3><small>TRUST</small><p>Fraud prevention and trust</p></article>
+          <article class="product" id="aGames"><h3>aGames</h3><small>PLAY / CREATE</small><p>Interactive worlds and fandom</p></article>
+          <article class="product" id="aBeauty"><h3>aBeauty</h3><small>STYLE</small></article>
+          <article class="product" id="aCommerce"><h3>aCommerce</h3><small>COMMERCE</small></article>
+          <article class="product" id="aStyle"><h3>aStyle</h3><small>STYLE / CRAFT</small><p>Made-to-order atelier platform</p></article>
+          <article class="product" id="aLearn"><h3>aLearn</h3><small>LEARN / CAPABILITY</small><p>Human capability operating system</p></article>
+          <article class="product" id="aRed"><h3>aRed</h3><small>LOVE</small><p>Love, memory and meaningful moments</p></article>
+          <article class="product" id="aAwards"><h3>aAwards</h3><small>RECOGNITION</small><p>The House of Recognition</p></article>
+          <article class="product" id="EKWANO"><h3>EKWANO</h3><small>MOVE</small><p>Travel Operating System</p></article>
+          <article class="product" id="aMax"><h3>aMax</h3><small>PRODUCTIVITY</small><p>Work intelligence and plugin operating layer</p></article>
+          <article class="product" id="aGrow"><h3>aGrow</h3><small>GROW</small><p>One platform for digital growth operations</p></article>
+          <article class="product" id="aHealth"><h3>aHealth</h3><small>HEALTH</small></article>
         </div>
       </div>
     </section>

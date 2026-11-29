@@ -6,6 +6,8 @@ import { fileURLToPath } from "node:url";
 const publicRoot = fileURLToPath(new URL("../public/", import.meta.url));
 const contentTypes = {
   ".html": "text/html; charset=utf-8",
+  ".js": "text/javascript; charset=utf-8",
+  ".json": "application/json",
   ".css": "text/css; charset=utf-8",
   ".svg": "image/svg+xml",
   ".png": "image/png",
@@ -17,12 +19,14 @@ const contentTypes = {
 const server = http.createServer(async (request, response) => {
   try {
     const pathname = new URL(request.url, "http://localhost").pathname;
-    const filename = pathname === "/" ? "index.html" : pathname.slice(1);
+    const filename = /^\/(aWork|apps)\/?$/.test(pathname)
+      ? pathname.split("/")[1] + "/index.html"
+      : pathname === "/" ? "index.html" : pathname.slice(1);
     let status = 200;
     let body;
     let extension = path.extname(filename);
     try {
-      if (!/^[a-zA-Z0-9_-]+\.[a-zA-Z0-9]+$/.test(filename)) {
+      if (!/^(?:(?:aWork|apps)\/)?[a-zA-Z0-9_-]+\.[a-zA-Z0-9]+$/.test(filename)) {
         throw Object.assign(new Error("Unknown route"), { code: "ENOENT" });
       }
       body = await readFile(path.join(publicRoot, filename));

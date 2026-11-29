@@ -7,8 +7,8 @@
   "theme_color": "#070707",
   "icons": [
     {
-      "src": "/logo-on-lightmood.png",
-      "sizes": "1254x1254",
+      "src": "/favicon-rounded.png",
+      "sizes": "256x256",
       "type": "image/png"
     }
   ]

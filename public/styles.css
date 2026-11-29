@@ -84,3 +84,46 @@ h1 span { color: #ccc; }
   .button { transition: none; }
   .button:hover { transform: none; }
 }
+
+/* The compact bar expands its product links as space allows. */
+.site-header .bar { width: min(94%, 96rem); min-height: 3.25rem; flex-wrap: nowrap; gap: clamp(.6rem, 2vw, 2.5rem); }
+.desktop-links { flex: 1; justify-content: space-evenly; gap: .4rem; }
+.desktop-links a { font-size: .875rem; white-space: nowrap; }
+.extra-product { display: none; }
+@media (min-width: 1100px) {
+  .extra-product:nth-child(-n+8) { display: inline; }
+}
+@media (min-width: 1500px) {
+  .extra-product { display: inline; }
+}
+.tools { display: flex; margin-left: auto; }
+.tools button { display: grid; place-items: center; width: 2.75rem; height: 3rem; border: 0; color: white; background: transparent; cursor: pointer; }
+.tools button[aria-expanded="true"] { background: #252525; border-radius: .4rem; }
+.tools button:focus-visible { outline: 2px solid currentColor; outline-offset: -3px; }
+.tools .menu-toggle, .site-header [hidden] { display: none; }
+.tools i { display: block; font-style: normal; position: relative; }
+.glass { width: 15px; height: 15px; border: 1.6px solid currentColor; border-radius: 50%; }
+.glass::after { content: ""; position: absolute; width: 7px; height: 1.6px; right: -5px; bottom: -2px; background: currentColor; transform: rotate(46deg); }
+.download { font: 20px/17px Arial,sans-serif; width: 19px; padding-bottom: 2px; border-bottom: 1.6px solid; }
+.hamburger { width: 19px; height: 9px; border-block: 1.6px solid; }
+.drop { position: absolute; top: 100%; inset-inline: 0; max-height: 75dvh; overflow-y: auto; overscroll-behavior: contain; background: #121212; border-block: 1px solid #333; box-shadow: 0 1rem 2rem #0003; }
+.drop > .wrap { padding-block: 1.6rem 2rem; }
+.drop label { display: block; margin-bottom: .5rem; color: #bbb; }
+.drop input { display: block; width: min(100%, 36rem); padding: .7rem .9rem; border: 1px solid #777; border-radius: .5rem; background: #222; color: white; }
+.drop-links { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(9rem,100%),1fr)); gap: .25rem 1rem; list-style: none; padding: 0; margin: 1rem 0 0; }
+.drop a { display: inline-flex; align-items: center; min-height: 44px; }
+.drop a:hover, .product a:hover { text-decoration: underline; text-underline-offset: .22em; }
+.drop nav { display: block; }
+.drop nav > a { margin-right: 1.5rem; }
+.subpage { padding-block: clamp(3.5rem,8vw,8rem); min-height: 65vh; }
+.sub-lede, .sub-section p, .install-help p { max-width: 45ch; color: #ccc; margin: 1.4rem 0 2rem; font-size: 1.15rem; }
+.sub-section, .install-help { margin-top: 4rem; border-top: 1px solid #444; padding-top: 2rem; }
+.sub-section a { text-decoration: underline; }
+.app-list { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,18rem),1fr)); gap: 2rem; }
+.app-list article { padding-block: 1.5rem; border-top: 1px solid #444; }
+.app-list p { max-width: 38ch; margin: .6rem 0 1.5rem; color: #ccc; }
+.install-help summary { cursor: pointer; }
+@media (max-width: 760px) {
+  .interactive .desktop-links { display: none; }
+  .tools .menu-toggle:not([hidden]) { display: grid; }
+}

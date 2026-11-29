@@ -8,7 +8,7 @@ if (url.protocol !== "https:" || url.username || url.password || url.pathname !=
 }
 
 const origin = url.origin;
-const html = await readFile("public/index.html", "utf8");
+const routes = ["", "aWork/", "apps/"];
 const organization = {
   "@context": "https://schema.org",
   "@type": "Organization",
@@ -17,15 +17,20 @@ const organization = {
   url: url.href
 };
 const preview = process.env.VERCEL_ENV && process.env.VERCEL_ENV !== "production";
-const metadata = [
-  '<link rel="canonical" href="' + url.href + '">',
-  '<meta property="og:url" content="' + url.href + '">',
-  '<meta property="og:image" content="' + origin + '/allmorrow-social.jpg">',
-  '<meta property="og:image:alt" content="ALLMORROW: Everything after today. A silver ribbon sculpture on black.">',
-  '<script type="application/ld+json">' + JSON.stringify(organization) + '</script>'
-];
-if (preview) metadata.push('<meta name="robots" content="noindex">');
 await cp("public", "dist", { recursive: true });
-await writeFile("dist/index.html", html.replace("</head>", metadata.join("\n  ") + "\n</head>"));
-await writeFile("dist/sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>' + url.href + '</loc></url></urlset>\n');
+for (const route of routes) {
+  const canonical = new URL(route, url).href;
+  const file = "dist/" + route + "index.html";
+  const html = await readFile(file, "utf8");
+  const metadata = [
+    `<link rel="canonical" href="${canonical}">`,
+    `<meta property="og:url" content="${canonical}">`,
+    `<meta property="og:image" content="${origin}/allmorrow-social.jpg">`,
+    '<script type="application/ld+json">' + JSON.stringify(organization) + '</script>'
+  ];
+  if (preview) metadata.push('<meta name="robots" content="noindex">');
+  await writeFile(file, html.replace("</head>", metadata.join("\n  ") + "\n</head>"));
+}
+const entries = routes.map(route => "<url><loc>" + new URL(route, url).href + "</loc></url>");
+await writeFile("dist/sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + entries.join("") + "</urlset>\n");
 await writeFile("dist/robots.txt", "User-agent: *\nAllow: /\nSitemap: " + origin + "/sitemap.xml\n");
