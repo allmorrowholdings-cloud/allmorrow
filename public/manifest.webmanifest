@@ -7,9 +7,9 @@
   "theme_color": "#070707",
   "icons": [
     {
-      "src": "/fav.svg",
-      "sizes": "any",
-      "type": "image/svg+xml"
+      "src": "/logo-on-lightmood.png",
+      "sizes": "1254x1254",
+      "type": "image/png"
     }
   ]
 }
