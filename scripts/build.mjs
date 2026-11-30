@@ -19,7 +19,7 @@ const organization = {
   name: "Allmorrow",
   legalName: "Allmorrow Holdings Ltd.",
   url: corporateOrigin + "/",
-  description: "Allmorrow Holdings Ltd. is a software and technology company founded in Ghana by Phillipa Aidoo, developing digital applications and intelligent platforms for a global audience.",
+  description: "Allmorrow Holdings Ltd. is a multinational software and technology company founded in Ghana by Phillipa Aidoo, developing digital applications and intelligent platforms for a global audience.",
   slogan: "Everything after today.",
   logo: {"@type":"ImageObject","@id":corporateOrigin+"/#logo",url:corporateOrigin+"/logo.png"},
   founder: {"@type":"Person","@id":corporateOrigin+"/about/#founder",name:"Phillipa Aidoo"},
@@ -66,6 +66,22 @@ for (const route of staticRoutes) {
   if (preview) metadata.push('<meta name="robots" content="noindex">');
   await writeFile(file, html.replace("</head>", metadata.join("\n  ") + "\n</head>"));
 }
-const entries = routes.map(route => "<url><loc>" + new URL(route === "aWork/" ? "aWork" : route === "aRed/" ? "aRed" : route, url).href + "</loc></url>");
-await writeFile("dist/sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + entries.join("") + "</urlset>\n");
-await writeFile("dist/robots.txt", "User-agent: *\nAllow: /\nSitemap: " + origin + "/sitemap.xml\n");
+// AM_SITEMAP_INDEX_B09
+const sitemapNS = "http://www.sitemaps.org/schemas/sitemap/0.9";
+const xmlHeader = '<?xml version="1.0" encoding="UTF-8"?>\n';
+const xmlEscape = value => String(value).replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;").replaceAll('"', "&quot;").replaceAll("'", "&apos;");
+const publicUrl = path => new URL(path, corporateOrigin + "/").href;
+const canonicalProductUrl = p => publicUrl(["aWork", "aRed"].includes(p.name) ? "/" + p.name : p.url);
+const corporateUrls = ["/", "/about/", "/products/", "/contact/", "/apps/"].map(publicUrl);
+const productUrls = [...new Set(products.map(canonicalProductUrl))];
+const urlset = urls => xmlHeader + `<urlset xmlns="${sitemapNS}">` + urls.map(loc => `<url><loc>${xmlEscape(loc)}</loc></url>`).join("") + "</urlset>\n";
+await writeFile("dist/sitemap-corporate.xml", urlset(corporateUrls));
+await writeFile("dist/sitemap-products.xml", urlset(productUrls));
+// These two application sitemap endpoints already exist in their respective Next.js apps.
+// They are served on the corporate hostname through the existing Vercel rewrites.
+const childSitemaps = ["/sitemap-corporate.xml", "/sitemap-products.xml", "/aWork/sitemap.xml", "/aRed/sitemap.xml"].map(publicUrl);
+await writeFile("dist/sitemap.xml", xmlHeader + `<sitemapindex xmlns="${sitemapNS}">` + childSitemaps.map(loc => `<sitemap><loc>${xmlEscape(loc)}</loc></sitemap>`).join("") + "</sitemapindex>\n");
+// Root robots.txt is authoritative for this hostname. Allow fetching noindex directives;
+// authentication and the application's existing noindex / no-store controls remain in force.
+// Preview HTML continues to receive its existing noindex metadata.
+await writeFile("dist/robots.txt", "User-agent: *\nAllow: /\nSitemap: " + publicUrl("/sitemap.xml") + "\n");
