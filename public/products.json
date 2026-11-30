@@ -2,108 +2,108 @@
   {
     "id": "v14",
     "name": "aWork",
-    "domain": "SERVICES",
-    "thesis": "Find skilled artisans in Ghana for repairs, installations and custom work.",
+    "domain": "SKILLED PROFESSIONAL SERVICES",
+    "thesis": "Find skilled artisans and professionals in Ghana for repairs, installations and custom work.",
     "url": "/aWork/",
     "appUrl": "https://www.allmorrow.com/aWork"
   },
   {
     "id": "v01",
     "name": "aBook",
-    "domain": "WORK",
-    "thesis": "An Allmorrow product",
+    "domain": "BOOKS AND DIGITAL STORYTELLING",
+    "thesis": "Discover aBook, Allmorrow’s books and digital storytelling product.",
     "url": "/aBook/"
   },
   {
     "id": "v02",
     "name": "aGreen",
-    "domain": "CREATE",
-    "thesis": "An Allmorrow product",
+    "domain": "SUSTAINABILITY AND CIRCULAR ECONOMY",
+    "thesis": "Discover aGreen, Allmorrow’s product focused on sustainability and the circular economy.",
     "url": "/aGreen/"
   },
   {
     "id": "v03",
     "name": "aSecure",
-    "domain": "TRUST",
-    "thesis": "Fraud prevention and trust",
+    "domain": "CYBERSECURITY AND FRAUD PREVENTION",
+    "thesis": "Discover aSecure, Allmorrow’s product focused on fraud prevention and digital trust.",
     "url": "/aSecure/"
   },
   {
     "id": "v04",
     "name": "aGames",
-    "domain": "PLAY / CREATE",
-    "thesis": "Interactive worlds and fandom",
+    "domain": "GAMING AND ENTERTAINMENT",
+    "thesis": "Explore aGames, Allmorrow’s interactive worlds and gaming entertainment product.",
     "url": "/aGames/"
   },
   {
     "id": "v05",
     "name": "aBeauty",
-    "domain": "STYLE",
-    "thesis": "An Allmorrow product",
+    "domain": "BEAUTY AND PERSONAL CARE",
+    "thesis": "Discover aBeauty, Allmorrow’s beauty and personal care product.",
     "url": "/aBeauty/"
   },
   {
     "id": "v06",
     "name": "aCommerce",
-    "domain": "COMMERCE",
-    "thesis": "An Allmorrow product",
+    "domain": "DIGITAL COMMERCE",
+    "thesis": "Discover aCommerce, Allmorrow’s digital commerce product.",
     "url": "/aCommerce/"
   },
   {
     "id": "v07",
     "name": "aStyle",
-    "domain": "STYLE / CRAFT",
-    "thesis": "Made-to-order atelier platform",
+    "domain": "FASHION AND MADE-TO-ORDER DESIGN",
+    "thesis": "Discover aStyle, Allmorrow’s made-to-order atelier and fashion platform.",
     "url": "/aStyle/"
   },
   {
     "id": "v08",
     "name": "aLearn",
-    "domain": "LEARN / CAPABILITY",
-    "thesis": "Human capability operating system",
+    "domain": "EDUCATION AND SKILLS DEVELOPMENT",
+    "thesis": "Discover aLearn, Allmorrow’s product focused on learning and human capability.",
     "url": "/aLearn/"
   },
   {
     "id": "v09",
     "name": "aRed",
-    "domain": "LOVE",
-    "thesis": "Create personal letters, memory jars, artwork and meaningful gifts.",
+    "domain": "PERSONALIZED LETTERS AND VIRTUAL GIFTS",
+    "thesis": "Create personalized letters, memory jars, artwork, virtual hugs and interactive digital gifts with aRed.",
     "appUrl": "https://www.allmorrow.com/aRed",
     "url": "/aRed/"
   },
   {
     "id": "v10",
     "name": "aAwards",
-    "domain": "RECOGNITION",
-    "thesis": "The House of Recognition",
+    "domain": "RECOGNITION AND EXCELLENCE",
+    "thesis": "Discover aAwards, Allmorrow’s House of Recognition, focused on achievement and excellence.",
     "url": "/aAwards/"
   },
   {
     "id": "v11",
     "name": "aTravels",
-    "domain": "MOVE",
-    "thesis": "Travel Operating System",
+    "domain": "TRAVEL AND MOBILITY",
+    "thesis": "Discover aTravels, Allmorrow’s travel and mobility technology product.",
     "url": "/aTravels/"
   },
   {
     "id": "v12",
     "name": "aMax",
-    "domain": "PRODUCTIVITY",
-    "thesis": "Work intelligence and plugin operating layer",
+    "domain": "PRODUCTIVITY AND WORK INTELLIGENCE",
+    "thesis": "Discover aMax, Allmorrow’s work intelligence and productivity product.",
     "url": "/aMax/"
   },
   {
     "id": "v13",
     "name": "aGrow",
-    "domain": "GROW",
-    "thesis": "One platform for digital growth operations",
+    "domain": "DIGITAL BUSINESS GROWTH",
+    "thesis": "Discover aGrow, Allmorrow’s digital growth operations product.",
     "url": "/aGrow/"
   },
   {
     "id": "v15",
     "name": "aHealth",
-    "domain": "HEALTH",
-    "thesis": "An Allmorrow product",
+    "domain": "HEALTH AND WELLBEING",
+    "thesis": "Discover aHealth, Allmorrow’s health and wellbeing technology product.",
     "url": "/aHealth/"
   }
 ]
