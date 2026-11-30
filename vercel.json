@@ -10,6 +10,14 @@
     {
       "source": "/aWork/:path*",
       "destination": "https://handework-alpha.vercel.app/aWork/:path*"
+    },
+    {
+      "source": "/aRed",
+      "destination": "https://mwahli.vercel.app/aRed"
+    },
+    {
+      "source": "/aRed/:path*",
+      "destination": "https://mwahli.vercel.app/aRed/:path*"
     }
   ],
   "redirects": [
@@ -81,6 +89,26 @@
     {
       "source": "/awork/:path+",
       "destination": "/aWork/:path+",
+      "permanent": true
+    },
+    {
+      "source": "/aRed/",
+      "destination": "/aRed",
+      "permanent": true
+    },
+    {
+      "source": "/ared",
+      "destination": "/aRed",
+      "permanent": true
+    },
+    {
+      "source": "/ared/",
+      "destination": "/aRed",
+      "permanent": true
+    },
+    {
+      "source": "/ared/:path+",
+      "destination": "/aRed/:path+",
       "permanent": true
     }
   ]
