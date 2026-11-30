@@ -22,7 +22,7 @@ const organization = {
   description: "Allmorrow Holdings Ltd. is a multinational software and technology company founded in Ghana by Phillipa Aidoo, developing digital applications and intelligent platforms for a global audience.",
   slogan: "Everything after today.",
   logo: {"@type":"ImageObject","@id":corporateOrigin+"/#logo",url:corporateOrigin+"/logo.png"},
-  founder: {"@type":"Person","@id":corporateOrigin+"/about/#founder",name:"Phillipa Aidoo"},
+  founder: {"@type":"Person","@id":corporateOrigin+"/founder/#phillipa-aidoo",name:"Phillipa Aidoo"},
   foundingLocation: {"@type":"Country",name:"Ghana"},
   knowsAbout: ["Software development","Digital applications","Technology platforms"]
 };
@@ -79,9 +79,22 @@ await writeFile("dist/sitemap-corporate.xml", urlset(corporateUrls));
 await writeFile("dist/sitemap-products.xml", urlset(productUrls));
 // These two application sitemap endpoints already exist in their respective Next.js apps.
 // They are served on the corporate hostname through the existing Vercel rewrites.
-const childSitemaps = ["/sitemap-corporate.xml", "/sitemap-products.xml", "/aWork/sitemap.xml", "/aRed/sitemap.xml"].map(publicUrl);
+const childSitemaps = ["/founder/sitemap.xml", "/sitemap-corporate.xml", "/sitemap-products.xml", "/aWork/sitemap.xml", "/aRed/sitemap.xml"].map(publicUrl);
 await writeFile("dist/sitemap.xml", xmlHeader + `<sitemapindex xmlns="${sitemapNS}">` + childSitemaps.map(loc => `<sitemap><loc>${xmlEscape(loc)}</loc></sitemap>`).join("") + "</sitemapindex>\n");
 // Root robots.txt is authoritative for this hostname. Allow fetching noindex directives;
 // authentication and the application's existing noindex / no-store controls remain in force.
 // Preview HTML continues to receive its existing noindex metadata.
 await writeFile("dist/robots.txt", "User-agent: *\nAllow: /\nSitemap: " + publicUrl("/sitemap.xml") + "\n");
+
+// AM_FOUNDER_MIGRATION
+if (preview) {
+  const { readdir } = await import("node:fs/promises");
+  async function protectFounder(dir) {
+    for (const item of await readdir(dir,{withFileTypes:true})) {
+      const file=dir+"/"+item.name;
+      if(item.isDirectory()) await protectFounder(file);
+      else if(item.name.endsWith(".html")) { const html=await readFile(file,"utf8"); await writeFile(file,html.replace("</head>",'<meta name="robots" content="noindex">\n</head>')); }
+    }
+  }
+  await protectFounder("dist/founder");
+}
