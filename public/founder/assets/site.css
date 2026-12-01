@@ -67,3 +67,9 @@
 .am-founder-main img{max-width:100%}
 @media(max-width:991px){.am-founder-main .hero-image{margin-top:1.5rem}.am-founder-main .book-feature{grid-template-columns:1fr}.am-founder-main .hero h1{font-size:clamp(3.7rem,11vw,6rem)}}
 @media(max-width:600px){.am-founder-main .hero-buttons{align-items:flex-start}.am-founder-main .service-card{gap:.75rem}.am-founder-main .nav-tabs{flex-wrap:wrap}.am-founder-main .section{padding-block:3.5rem}.am-founder allmorrow-navigation:not(:defined)>nav{min-height:60px}}
+
+/* Founder V4: centered single-column biography */
+.am-founder-main #biography .am-centered-bio {width:100%;max-width:64ch;margin-inline:auto;text-align:center;font-size:clamp(1rem,1.35vw,1.18rem);line-height:1.8;}
+.am-founder-main #biography .am-centered-bio p {max-width:none;margin:0 auto 1.5rem;}
+.am-founder-main #biography .am-centered-bio .read-more {display:inline-block;max-width:100%;margin-top:.4rem;}
+@media(max-width:600px){.am-founder-main #biography .am-centered-bio{line-height:1.7;overflow-wrap:break-word;}.am-founder-main #biography .am-centered-bio p{margin-bottom:1.25rem;}}

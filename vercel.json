@@ -123,22 +123,22 @@
     },
     {
       "source": "/founder/press",
-      "destination": "/founder/#short-biography",
+      "destination": "/founder/#biography",
       "permanent": true
     },
     {
       "source": "/founder/press/",
-      "destination": "/founder/#short-biography",
+      "destination": "/founder/#biography",
       "permanent": true
     },
     {
       "source": "/founder/contact",
-      "destination": "/founder/#short-biography",
+      "destination": "/founder/#biography",
       "permanent": true
     },
     {
       "source": "/founder/contact/",
-      "destination": "/founder/#short-biography",
+      "destination": "/founder/#biography",
       "permanent": true
     },
     {
