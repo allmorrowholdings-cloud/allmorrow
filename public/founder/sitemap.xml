@@ -1,13 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url><loc>https://www.allmorrow.com/founder/</loc><image:image><image:loc>https://www.allmorrow.com/founder/assets/photos/phillipa-hero.webp</image:loc></image:image></url>
-  <url><loc>https://www.allmorrow.com/founder/about/</loc><image:image><image:loc>https://www.allmorrow.com/founder/assets/photos/phillipa-portrait.webp</image:loc></image:image></url>
-  <url><loc>https://www.allmorrow.com/founder/ventures/</loc></url>
   <url><loc>https://www.allmorrow.com/founder/ventures/allmorrow/</loc></url>
   <url><loc>https://www.allmorrow.com/founder/portfolio/</loc></url>
   <url><loc>https://www.allmorrow.com/founder/books/</loc><image:image><image:loc>https://www.allmorrow.com/founder/assets/photos/blue-rubber-slippers.webp</image:loc></image:image></url>
   <url><loc>https://www.allmorrow.com/founder/books/my-blue-rubber-slippers/</loc><image:image><image:loc>https://www.allmorrow.com/founder/assets/photos/blue-rubber-slippers.webp</image:loc></image:image></url>
   <url><loc>https://www.allmorrow.com/founder/journal/</loc></url>
-  <url><loc>https://www.allmorrow.com/founder/press/</loc><image:image><image:loc>https://www.allmorrow.com/founder/assets/photos/phillipa-portrait.webp</image:loc></image:image></url>
-  <url><loc>https://www.allmorrow.com/founder/contact/</loc></url>
 </urlset>

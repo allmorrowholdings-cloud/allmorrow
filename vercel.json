@@ -110,6 +110,46 @@
       "source": "/ared/:path+",
       "destination": "/aRed/:path+",
       "permanent": true
+    },
+    {
+      "source": "/founder/about",
+      "destination": "/founder/#biography",
+      "permanent": true
+    },
+    {
+      "source": "/founder/about/",
+      "destination": "/founder/#biography",
+      "permanent": true
+    },
+    {
+      "source": "/founder/press",
+      "destination": "/founder/#short-biography",
+      "permanent": true
+    },
+    {
+      "source": "/founder/press/",
+      "destination": "/founder/#short-biography",
+      "permanent": true
+    },
+    {
+      "source": "/founder/contact",
+      "destination": "/founder/#short-biography",
+      "permanent": true
+    },
+    {
+      "source": "/founder/contact/",
+      "destination": "/founder/#short-biography",
+      "permanent": true
+    },
+    {
+      "source": "/founder/ventures",
+      "destination": "/founder/",
+      "permanent": true
+    },
+    {
+      "source": "/founder/ventures/",
+      "destination": "/founder/",
+      "permanent": true
     }
   ]
 }
