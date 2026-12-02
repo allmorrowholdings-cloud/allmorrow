@@ -18,6 +18,14 @@
     {
       "source": "/aRed/:path*",
       "destination": "https://mwahli.vercel.app/aRed/:path*"
+    },
+    {
+      "source": "/aGreen",
+      "destination": "https://agreen-iota.vercel.app/aGreen"
+    },
+    {
+      "source": "/aGreen/:path*",
+      "destination": "https://agreen-iota.vercel.app/aGreen/:path*"
     }
   ],
   "redirects": [
@@ -149,6 +157,26 @@
     {
       "source": "/founder/ventures/",
       "destination": "/founder/",
+      "permanent": true
+    },
+    {
+      "source": "/aGreen/",
+      "destination": "/aGreen",
+      "permanent": true
+    },
+    {
+      "source": "/agreen",
+      "destination": "/aGreen",
+      "permanent": true
+    },
+    {
+      "source": "/agreen/",
+      "destination": "/aGreen",
+      "permanent": true
+    },
+    {
+      "source": "/agreen/:path+",
+      "destination": "/aGreen/:path+",
       "permanent": true
     }
   ]
