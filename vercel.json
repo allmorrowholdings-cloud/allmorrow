@@ -178,6 +178,56 @@
       "source": "/agreen/:path+",
       "destination": "/aGreen/:path+",
       "permanent": true
+    },
+    {
+      "source": "/services/architecture",
+      "destination": "/aWork/services/architecture",
+      "permanent": true
+    },
+    {
+      "source": "/services/ac-repair",
+      "destination": "/aWork/services/ac-repair",
+      "permanent": true
+    },
+    {
+      "source": "/services/welding",
+      "destination": "/aWork/services/welding",
+      "permanent": true
+    },
+    {
+      "source": "/services/electrical",
+      "destination": "/aWork/services/electrical",
+      "permanent": true
+    },
+    {
+      "source": "/services/roofing",
+      "destination": "/aWork/services/roofing",
+      "permanent": true
+    },
+    {
+      "source": "/services/solar-installation",
+      "destination": "/aWork/services/solar-installation",
+      "permanent": true
+    },
+    {
+      "source": "/services/cleaning",
+      "destination": "/aWork/services/cleaning",
+      "permanent": true
+    },
+    {
+      "source": "/services/structural-engineering",
+      "destination": "/aWork/services/structural-engineering",
+      "permanent": true
+    },
+    {
+      "source": "/services/website-development",
+      "destination": "/aWork/services/website-development",
+      "permanent": true
+    },
+    {
+      "source": "/artisan/pro",
+      "destination": "/aWork/artisan/pro",
+      "permanent": true
     }
   ]
 }
